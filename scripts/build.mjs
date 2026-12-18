@@ -117,4 +117,5 @@ for (const page of pages) {
   const target = join(out,page.file); await mkdir(dirname(target),{recursive:true}); await writeFile(target,layout(page));
 }
 await writeFile(join(out,'.nojekyll'),'');
+await writeFile(join(out,'CNAME'),'aetandrian.com\n');
 console.log(`Built ${pages.length} pages in docs/.`);
