@@ -1,0 +1,138 @@
+{
+  "name": "Aetandrian WR",
+  "firstName": "Etan",
+  "initials": "AWR",
+  "headline": "Data Engineering | SQL | Apache Spark",
+  "homeTyping": [
+    {
+      "text": "I am a data enthusiast."
+    },
+    {
+      "text": "I love working with data."
+    },
+    {
+      "text": "I did a Master's at UGM."
+    },
+    {
+      "text": "I am a Technical Data Analyst at Telkomsel DigiAds."
+    },
+    {
+      "text": "I work with Python, SQL, and Apache Spark."
+    },
+    {
+      "text": "I am passionate about data engineering and AI."
+    },
+    {
+      "text": "I enjoy building data pipelines."
+    },
+    {
+      "text": "I like turning manual processes into automated workflows."
+    },
+    {
+      "text": "I find satisfaction in uncovering meaningful insights from data."
+    },
+    {
+      "text": "I hope you have a great day!"
+    }
+  ],
+  "location": "South Jakarta, Indonesia",
+  "phone": "+62 822-7947-6485",
+  "email": "aetandrian@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/aetandrianwr",
+  "github": "https://github.com/aetandrianwr",
+  "siteUrl": "https://aetandrianwr.github.io",
+  "summary": "Data professional with 5+ years of experience in big data analytics, distributed data processing, ETL pipelines, and workflow automation in telecommunications and digital advertising. Experienced in developing scalable data pipelines and delivering data solutions using Python, SQL, and Apache Spark. Master's degree in Information Technology, with research focused on deep learning and predictive modeling.",
+  "experience": [
+    {
+      "organization": "Telkomsel Digital Advertising",
+      "location": "South Jakarta",
+      "period": "Nov 2021 – Present",
+      "role": "Technical Staff / Data Analyst",
+      "bullets": [
+        "Designed, developed, and maintained ETL pipelines to ingest and transform transactional data from a self-service digital advertising platform (OLTP) into structured, analytics-ready datasets, supporting downstream analytics and business operations.",
+        "Developed automated data processing and audience generation workflows using Python, SQL, and Apache Spark, standardizing audience segmentation processes and reducing manual preparation time by 50–75%.",
+        "Delivered actionable insights through large-scale data analysis using Apache Spark to support commercial decision-making, presales, and strategic audience targeting for digital advertising campaigns.",
+        "Optimized audience targeting for digital advertising campaigns through predictive modeling, achieving an average 40% improvement in click-through rate (CTR) without increasing campaign volume.",
+        "Collaborated with sales, operations, and technical teams to translate business requirements into data-driven advertising and audience targeting strategies."
+      ]
+    },
+    {
+      "organization": "Gadjah Mada University",
+      "location": "Sleman, DI Yogyakarta",
+      "period": "Nov 2025 – Jul 2026",
+      "role": "Graduate Researcher",
+      "bullets": [
+        "Built scalable data preprocessing workflows for GPS mobility datasets using Apache Spark on Ilum, implementing data cleaning, transformation, and processing before storing datasets in MinIO and structuring them in Hive for querying.",
+        "Designed, developed, and evaluated a deep learning model for next-location prediction, achieving an improvement of up to 8.05 percentage points in prediction accuracy over the best-performing baseline model."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Gadjah Mada University",
+      "location": "Sleman, DI Yogyakarta",
+      "period": "Feb 2024 – Jul 2026",
+      "degree": "Master of Engineering in Information Technology",
+      "gpa": "3.95 / 4.00",
+      "bullets": []
+    },
+    {
+      "institution": "Polytechnic Institute of Nuclear Technology",
+      "location": "Sleman, DI Yogyakarta",
+      "period": "Sep 2017 – Oct 2021",
+      "degree": "Bachelor of Applied Engineering in Electronics and Instrumentation",
+      "gpa": "3.68 / 4.00",
+      "bullets": [
+        "Received academic excellence scholarships in semesters 5, 6, and 8."
+      ]
+    }
+  ],
+  "skills": {
+    "Technical Expertise": [
+      "Big Data Analytics",
+      "ETL / ELT & Data Pipelines",
+      "Machine Learning",
+      "RDBMS",
+      "Data Warehousing"
+    ],
+    "Programming & Tools": [
+      "Python",
+      "SQL",
+      "Apache Spark",
+      "Hive",
+      "Hadoop",
+      "PyTorch",
+      "AWS",
+      "Apache Airflow",
+      "Kafka"
+    ]
+  },
+  "certifications": [
+    {
+      "title": "IBM Data Engineering",
+      "url": "https://www.coursera.org/account/accomplishments/specialization/certificate/6UFQBM8PT1XP"
+    },
+    {
+      "title": "DeepLearning.AI Data Engineering (AWS)",
+      "url": "https://www.coursera.org/account/accomplishments/specialization/certificate/2B8O4VUQS4YG"
+    },
+    {
+      "title": "Best Paper Award at the 2025 IC3INA Conference on Information and Data Processing",
+      "url": "https://intra.brin.go.id/public/uploads/digital_signature/2025/elvi003/withsign/6ce9d_5f423_BestpaperIDP.pdf",
+      "award": true
+    },
+    {
+      "title": "BI Foundations with SQL, ETL and Data Warehousing Specialization (IBM)",
+      "url": "https://www.coursera.org/account/accomplishments/specialization/certificate/AUZDUAF9V3MM"
+    },
+    {
+      "title": "IBM Data Science Specialization",
+      "url": "https://www.coursera.org/account/accomplishments/specialization/certificate/253U95D9A3LF"
+    },
+    {
+      "title": "BigQuery for Data Analysts",
+      "url": "https://www.coursera.org/account/accomplishments/certificate/P8FZA0Y26VU4"
+    }
+  ],
+  "resumePdf": "assets/pdfs/Resume_Aetandrian_WR.pdf"
+}

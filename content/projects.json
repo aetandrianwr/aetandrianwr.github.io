@@ -1,0 +1,197 @@
+[
+  {
+    "id": "retail-lakehouse",
+    "title": "Retail Data Lakehouse on AWS with Apache Iceberg",
+    "category": "Data engineering",
+    "description": "Developed a retail Data Lakehouse on AWS using medallion architecture, integrating relational data from Amazon RDS and semi-structured product ratings from Amazon S3. The platform uses AWS Glue, PySpark, and Apache Iceberg to support business reporting, analytical workloads, and machine learning.",
+    "tags": [
+      "AWS Glue",
+      "Amazon S3",
+      "Apache Iceberg",
+      "Apache Spark",
+      "Amazon Athena",
+      "AWS Lake Formation",
+      "Terraform",
+      "MySQL"
+    ],
+    "metric": "",
+    "metricLabel": "",
+    "image": "",
+    "imageAlt": "Retail Lakehouse illustrated cover",
+    "github": "https://github.com/aetandrianwr/retail-lakehouse/tree/main",
+    "link": "",
+    "linkLabel": "View project",
+    "details": [],
+    "figures": [
+      {
+        "image": "assets/project-evidence/retail-lakehouse-architecture.png",
+        "alt": "Retail lakehouse architecture with RDS and JSON sources, AWS Glue, S3 zones, Athena and Lake Formation",
+        "caption": "Architecture retail-lakehouse"
+      }
+    ],
+    "placeholder": false,
+    "coverTitle": "Retail Lakehouse",
+    "coverStyle": "lakehouse"
+  },
+  {
+    "id": "olist-ecommerce-warehouse",
+    "title": "AWS Data Warehouse for Olist E-commerce",
+    "category": "Data engineering",
+    "description": "Implemented a data warehouse on AWS using the Brazilian Olist public dataset, transforming OLTP data on orders, payments, products, and reviews into dimensional models and delivery performance dashboards.",
+    "tags": [
+      "Amazon S3",
+      "AWS Glue",
+      "Apache Spark",
+      "AWS Glue Data Catalog",
+      "Amazon Redshift",
+      "Amazon QuickSight",
+      "Dimensional Modeling"
+    ],
+    "metric": "",
+    "metricLabel": "",
+    "image": "",
+    "imageAlt": "Olist Data Warehouse illustrated cover",
+    "github": "",
+    "link": "https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce",
+    "linkLabel": "View source dataset",
+    "details": [],
+    "figures": [
+      {
+        "image": "assets/project-evidence/olist-warehouse-architecture.png",
+        "alt": "AWS data warehouse architecture from raw S3 storage through Glue and Redshift to QuickSight",
+        "caption": "Source: Olist project report, Figure 7 (p. 10)."
+      }
+    ],
+    "placeholder": false,
+    "coverTitle": "Olist Data Warehouse",
+    "coverStyle": "warehouse",
+    "report": "assets/pdfs/proj_dw.pdf",
+    "reportLabel": "Read project report (PDF)"
+  },
+  {
+    "id": "next-location-prediction",
+    "title": "Pointer-Generator Transformer for Next-Location Prediction",
+    "category": "Master’s thesis · ML research",
+    "description": "Developed a Transformer-based architecture combining global location prediction with an attention-based pointer mechanism to improve human mobility prediction and handle previously unseen locations appearing in the input history.",
+    "tags": [
+      "Deep Learning",
+      "Transformer",
+      "Pointer-Generator Network",
+      "Next-Location Prediction",
+      "PyTorch"
+    ],
+    "metric": "+8.05 pp",
+    "metricLabel": "Top-1 accuracy gain vs. best baseline on GeoLife",
+    "image": "",
+    "imageAlt": "Next-Location Prediction illustrated cover",
+    "github": "",
+    "link": "",
+    "linkLabel": "View project",
+    "details": [],
+    "figures": [
+      {
+        "image": "assets/project-evidence/pointer-generator-transformer.png",
+        "alt": "Pointer-Generator Transformer architecture with embedding layer, decoder, pointer, gate and generator",
+        "caption": "Source: Master’s thesis, Figure 3.6 (printed p. 42)."
+      }
+    ],
+    "placeholder": false,
+    "coverTitle": "Next-Location Prediction",
+    "coverStyle": "prediction",
+    "report": "assets/pdfs/proj_thesis.pdf",
+    "reportLabel": "Read thesis (PDF)"
+  },
+  {
+    "id": "cargo-vessel-trajectory",
+    "title": "Cargo Vessel Trajectory Prediction with AIS Data",
+    "category": "Machine learning",
+    "description": "Built a Spark preprocessing and deep-learning pipeline for forecasting cargo-vessel movement at 30-minute intervals using historical Automatic Identification System (AIS) records.",
+    "tags": [
+      "Apache Spark",
+      "Python",
+      "Keras",
+      "LSTM",
+      "GRU",
+      "Time Series",
+      "Geospatial Data"
+    ],
+    "metric": "",
+    "metricLabel": "",
+    "image": "",
+    "imageAlt": "Vessel Trajectory illustrated cover",
+    "github": "",
+    "link": "https://drive.google.com/drive/folders/15Pti0S0vWAp2_p-6pzMbIiWoW26ckU1Z?usp=sharing",
+    "linkLabel": "View project resources",
+    "details": [],
+    "figures": [
+      {
+        "image": "assets/project-evidence/vessel-trajectory-prediction.png",
+        "alt": "Two cargo-vessel trajectory prediction examples with actual and predicted paths shown in charts and maps",
+        "caption": "Gambar 23. Cargo vessel trajectory prediction: input, predicted and actual paths"
+      }
+    ],
+    "placeholder": false,
+    "coverTitle": "Vessel Trajectory",
+    "coverStyle": "trajectory",
+    "report": "assets/pdfs/proj_tracj_pred.pdf",
+    "reportLabel": "Read project report (PDF)"
+  },
+  {
+    "id": "los-angeles-crime-analysis",
+    "title": "Los Angeles Crime Data: Descriptive & Diagnostic Analysis",
+    "category": "Data analytics",
+    "description": "Descriptive and diagnostic analysis of Los Angeles crime data to understand crime patterns, identify geographic and temporal variations, and investigate socioeconomic factors associated with differences in crime incidence across the city.",
+    "tags": [
+      "Python",
+      "Apache Spark",
+      "GeoPandas",
+      "Spatial Join",
+      "Exploratory Data Analysis",
+      "Pearson Correlation"
+    ],
+    "metric": "",
+    "metricLabel": "",
+    "image": "",
+    "imageAlt": "LA Crime Analysis illustrated cover",
+    "github": "",
+    "link": "https://drive.google.com/drive/folders/10oprgof6RSajXM9kb7tUNT5Wfp--ObJM?usp=sharing",
+    "linkLabel": "View project resources",
+    "details": [],
+    "figures": [
+      {
+        "image": "assets/project-evidence/la-crime-premises-word-cloud.png",
+        "alt": "Word cloud of reported crime incidents by premises in Los Angeles",
+        "caption": "Gambar 13. Word Cloud of Crime Incidents by Premises"
+      }
+    ],
+    "placeholder": false,
+    "coverTitle": "LA Crime Analysis",
+    "coverStyle": "analytics",
+    "report": "assets/pdfs/proj_desc_diag_la_crime.pdf",
+    "reportLabel": "Read project report (PDF)"
+  },
+  {
+    "id": "weapon-detection",
+    "title": "Handgun & Sharp Weapon Detection System",
+    "category": "Computer vision",
+    "description": "Developed an object detection model achieving 97.17% mAP@0.50.",
+    "tags": [
+      "Computer Vision",
+      "Object Detection",
+      "Deep Learning",
+      "YOLOv3",
+      "TensorFlow"
+    ],
+    "metric": "97.17%",
+    "metricLabel": "mAP@0.50",
+    "image": "",
+    "imageAlt": "",
+    "github": "",
+    "link": "https://youtu.be/jGKKol1NMGI",
+    "linkLabel": "Watch demo",
+    "details": [],
+    "placeholder": false,
+    "coverTitle": "Object Detection",
+    "coverStyle": "vision"
+  }
+]

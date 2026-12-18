@@ -1,0 +1,13 @@
+{
+  "name": "aetandrianwr.github.io",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/serve.mjs --build",
+    "preview": "node scripts/serve.mjs",
+    "host": "node scripts/serve.mjs --build --host"
+  },
+  "engines": { "node": ">=18" }
+}
