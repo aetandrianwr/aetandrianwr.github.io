@@ -1,5 +1,62 @@
 [
   {
+    "id": "next-location-prediction",
+    "title": "Pointer-Generator Transformer for Next-Location Prediction",
+    "category": "Master’s thesis · ML research",
+    "description": "Developed a Transformer-based architecture combining global location prediction with an attention-based pointer mechanism to improve human mobility prediction and handle previously unseen locations appearing in the input history.",
+    "tags": [
+      "Deep Learning",
+      "Transformer",
+      "Pointer-Generator Network",
+      "Next-Location Prediction",
+      "PyTorch"
+    ],
+    "metric": "+8.05 pp",
+    "metricLabel": "Top-1 accuracy gain vs. best baseline on GeoLife",
+    "image": "",
+    "imageAlt": "Next-Location Prediction illustrated cover",
+    "github": "",
+    "link": "",
+    "linkLabel": "View project",
+    "details": [],
+    "figures": [
+      {
+        "image": "assets/project-evidence/pointer-generator-transformer.png",
+        "alt": "Pointer-Generator Transformer architecture with embedding layer, decoder, pointer, gate and generator",
+        "caption": "Source: Master’s thesis, Figure 3.6 (printed p. 42)."
+      }
+    ],
+    "placeholder": false,
+    "coverTitle": "Next-Location Prediction",
+    "coverStyle": "prediction",
+    "report": "assets/pdfs/proj_thesis.pdf",
+    "reportLabel": "Read thesis (PDF)"
+  },
+  {
+    "id": "weapon-detection",
+    "title": "Handgun & Sharp Weapon Detection System",
+    "category": "Computer vision",
+    "description": "Developed an object detection model achieving 97.17% mAP@0.50.",
+    "tags": [
+      "Computer Vision",
+      "Object Detection",
+      "Deep Learning",
+      "YOLOv3",
+      "TensorFlow"
+    ],
+    "metric": "97.17%",
+    "metricLabel": "mAP@0.50",
+    "image": "",
+    "imageAlt": "",
+    "github": "",
+    "link": "https://youtu.be/jGKKol1NMGI",
+    "linkLabel": "Watch demo",
+    "details": [],
+    "placeholder": false,
+    "coverTitle": "Object Detection",
+    "coverStyle": "vision"
+  },
+  {
     "id": "retail-lakehouse",
     "title": "Retail Data Lakehouse on AWS with Apache Iceberg",
     "category": "Data engineering",
@@ -32,74 +89,6 @@
     "placeholder": false,
     "coverTitle": "Retail Lakehouse",
     "coverStyle": "lakehouse"
-  },
-  {
-    "id": "olist-ecommerce-warehouse",
-    "title": "AWS Data Warehouse for Olist E-commerce",
-    "category": "Data engineering",
-    "description": "Implemented a data warehouse on AWS using the Brazilian Olist public dataset, transforming OLTP data on orders, payments, products, and reviews into dimensional models and delivery performance dashboards.",
-    "tags": [
-      "Amazon S3",
-      "AWS Glue",
-      "Apache Spark",
-      "AWS Glue Data Catalog",
-      "Amazon Redshift",
-      "Amazon QuickSight",
-      "Dimensional Modeling"
-    ],
-    "metric": "",
-    "metricLabel": "",
-    "image": "",
-    "imageAlt": "Olist Data Warehouse illustrated cover",
-    "github": "",
-    "link": "https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce",
-    "linkLabel": "View source dataset",
-    "details": [],
-    "figures": [
-      {
-        "image": "assets/project-evidence/olist-warehouse-architecture.png",
-        "alt": "AWS data warehouse architecture from raw S3 storage through Glue and Redshift to QuickSight",
-        "caption": "Source: Olist project report, Figure 7 (p. 10)."
-      }
-    ],
-    "placeholder": false,
-    "coverTitle": "Olist Data Warehouse",
-    "coverStyle": "warehouse",
-    "report": "assets/pdfs/proj_dw.pdf",
-    "reportLabel": "Read project report (PDF)"
-  },
-  {
-    "id": "next-location-prediction",
-    "title": "Pointer-Generator Transformer for Next-Location Prediction",
-    "category": "Master’s thesis · ML research",
-    "description": "Developed a Transformer-based architecture combining global location prediction with an attention-based pointer mechanism to improve human mobility prediction and handle previously unseen locations appearing in the input history.",
-    "tags": [
-      "Deep Learning",
-      "Transformer",
-      "Pointer-Generator Network",
-      "Next-Location Prediction",
-      "PyTorch"
-    ],
-    "metric": "+8.05 pp",
-    "metricLabel": "Top-1 accuracy gain vs. best baseline on GeoLife",
-    "image": "",
-    "imageAlt": "Next-Location Prediction illustrated cover",
-    "github": "",
-    "link": "",
-    "linkLabel": "View project",
-    "details": [],
-    "figures": [
-      {
-        "image": "assets/project-evidence/pointer-generator-transformer.png",
-        "alt": "Pointer-Generator Transformer architecture with embedding layer, decoder, pointer, gate and generator",
-        "caption": "Source: Master’s thesis, Figure 3.6 (printed p. 42)."
-      }
-    ],
-    "placeholder": false,
-    "coverTitle": "Next-Location Prediction",
-    "coverStyle": "prediction",
-    "report": "assets/pdfs/proj_thesis.pdf",
-    "reportLabel": "Read thesis (PDF)"
   },
   {
     "id": "cargo-vessel-trajectory",
@@ -171,27 +160,38 @@
     "reportLabel": "Read project report (PDF)"
   },
   {
-    "id": "weapon-detection",
-    "title": "Handgun & Sharp Weapon Detection System",
-    "category": "Computer vision",
-    "description": "Developed an object detection model achieving 97.17% mAP@0.50.",
+    "id": "olist-ecommerce-warehouse",
+    "title": "AWS Data Warehouse for Olist E-commerce",
+    "category": "Data engineering",
+    "description": "Implemented a data warehouse on AWS using the Brazilian Olist public dataset, transforming OLTP data on orders, payments, products, and reviews into dimensional models and delivery performance dashboards.",
     "tags": [
-      "Computer Vision",
-      "Object Detection",
-      "Deep Learning",
-      "YOLOv3",
-      "TensorFlow"
+      "Amazon S3",
+      "AWS Glue",
+      "Apache Spark",
+      "AWS Glue Data Catalog",
+      "Amazon Redshift",
+      "Amazon QuickSight",
+      "Dimensional Modeling"
     ],
-    "metric": "97.17%",
-    "metricLabel": "mAP@0.50",
+    "metric": "",
+    "metricLabel": "",
     "image": "",
-    "imageAlt": "",
+    "imageAlt": "Olist Data Warehouse illustrated cover",
     "github": "",
-    "link": "https://youtu.be/jGKKol1NMGI",
-    "linkLabel": "Watch demo",
+    "link": "https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce",
+    "linkLabel": "View source dataset",
     "details": [],
+    "figures": [
+      {
+        "image": "assets/project-evidence/olist-warehouse-architecture.png",
+        "alt": "AWS data warehouse architecture from raw S3 storage through Glue and Redshift to QuickSight",
+        "caption": "Source: Olist project report, Figure 7 (p. 10)."
+      }
+    ],
     "placeholder": false,
-    "coverTitle": "Object Detection",
-    "coverStyle": "vision"
+    "coverTitle": "Olist Data Warehouse",
+    "coverStyle": "warehouse",
+    "report": "assets/pdfs/proj_dw.pdf",
+    "reportLabel": "Read project report (PDF)"
   }
 ]
